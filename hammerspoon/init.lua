@@ -164,3 +164,31 @@ hs.hotkey.bind(hyperKey, "h", function()
     f.w = f.w + f.w * 0.1
     win:setFrame(f)
 end)
+
+-- resize to 80% width and move to right
+hs.hotkey.bind(hyperKey, "w", function()
+    local win = hs.window.focusedWindow()
+    local f = win:frame()
+    local screen = win:screen()
+    local max = screen:frame()
+
+    f.x = max.x + max.w * 0.2
+    f.y = max.y
+    f.w = max.w * 0.8
+    f.h = max.h
+    win:setFrame(f)
+end)
+
+-- resize to 80% width and move to left
+hs.hotkey.bind(hyperKey, "q", function()
+    local win = hs.window.focusedWindow()
+    local f = win:frame()
+    local screen = win:screen()
+    local max = screen:frame()
+
+    f.x = max.x
+    f.y = max.y
+    f.w = max.w * 0.8
+    f.h = max.h
+    win:setFrame(f)
+end)
