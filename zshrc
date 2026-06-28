@@ -1,3 +1,7 @@
+
+# Kiro CLI pre block. Keep at the top of this file.
+[[ -f "${HOME}/Library/Application Support/kiro-cli/shell/zshrc.pre.zsh" ]] && builtin source "${HOME}/Library/Application Support/kiro-cli/shell/zshrc.pre.zsh"
+
 #
 # Executes commands at the start of an interactive session.
 #
@@ -10,45 +14,59 @@ fi
 # Customize to your needs...
 compctl -g '~/.teamocil/*(:t:r)' teamocil
 
-autoload -Uz compinit
-compinit
-# End of lines added by compinstall
-
-# The next line updates PATH for the Google Cloud SDK.
-if [ -f '/Users/webdizz/.google-cloud-sdk/path.zsh.inc' ]; then source '/Users/webdizz/.google-cloud-sdk/path.zsh.inc'; fi
-
-# The next line enables shell command completion for gcloud.
-if [ -f '/Users/webdizz/.google-cloud-sdk/completion.zsh.inc' ]; then source '/Users/webdizz/.google-cloud-sdk/completion.zsh.inc'; fi
 
 if [ -d '/usr/local/opt/mysql-client/bin' ]; then export PATH="/usr/local/opt/mysql-client/bin:$PATH"; fi
 
 
-#THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
-export SDKMAN_DIR="/Users/webdizz/.sdkman"
-[[ -s "/Users/webdizz/.sdkman/bin/sdkman-init.sh" ]] && source "/Users/webdizz/.sdkman/bin/sdkman-init.sh"
 
 test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
 
 export PATH="/opt/homebrew/bin:$PATH"
-export PATH="${HOME}/.nodenv/shims:$PATH"
+
+# mise — single version manager for node, java, python, terraform
+eval "$(mise activate zsh)"
 export PATH="${HOME}/dev/.epam-cloud-maestro-cli/bin:$PATH"
-export PATH="$PATH:${HOME}/.dotnet/tools"
+export PATH="${HOME}/.local/bin:$PATH"
 
-export PATH="/opt/homebrew/opt/dotnet@6/bin:$PATH"
-export DOTNET_ROOT="/opt/homebrew/opt/dotnet@6/libexec"
 
-# >>> conda initialize >>>
-# !! Contents within this block are managed by 'conda init' !!
-__conda_setup="$('/opt/homebrew/Caskroom/miniconda/base/bin/conda' 'shell.zsh' 'hook' 2> /dev/null)"
-if [ $? -eq 0 ]; then
-    eval "$__conda_setup"
-else
-    if [ -f "/opt/homebrew/Caskroom/miniconda/base/etc/profile.d/conda.sh" ]; then
-        . "/opt/homebrew/Caskroom/miniconda/base/etc/profile.d/conda.sh"
-    else
-        export PATH="/opt/homebrew/Caskroom/miniconda/base/bin:$PATH"
-    fi
+
+export GOPATH=$HOME/go
+
+export PATH="/opt/homebrew/opt/mysql-client/bin:$PATH:$GOPATH/bin"
+
+source "$(brew --prefix)/share/google-cloud-sdk/path.zsh.inc"
+source "$(brew --prefix)/share/google-cloud-sdk/completion.zsh.inc"
+source "$(brew --prefix)/share/zsh/site-functions"
+
+autoload -U +X bashcompinit && bashcompinit
+complete -o nospace -C /opt/homebrew/bin/terramate terramate
+export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
+
+# PMI
+[[ -f "$HOME/.secrets.zsh" ]] && source "$HOME/.secrets.zsh"
+# The next line updates PATH for the Google Cloud SDK.
+if [ -f '/opt/homebrew/share/google-cloud-sdk/path.zsh.inc' ]; then . '/opt/homebrew/share/google-cloud-sdk/path.zsh.inc'; fi
+
+# The next line enables shell command completion for gcloud.
+if [ -f '/opt/homebrew/share/google-cloud-sdk/completion.zsh.inc' ]; then . '/opt/homebrew/share/google-cloud-sdk/completion.zsh.inc'; fi
+
+# Added by Antigravity
+export PATH="/Users/webdizz/.antigravity/antigravity/bin:$PATH"
+export PATH="/opt/homebrew/sbin:$PATH"
+
+[[ "$TERM_PROGRAM" == "kiro" ]] && . "$(kiro --locate-shell-integration-path zsh)"
+
+
+# Ghostty shell integration (explicitly sourced because Prezto can remove auto-injected hooks)
+if [[ -n $GHOSTTY_RESOURCES_DIR ]]; then
+  source "$GHOSTTY_RESOURCES_DIR"/shell-integration/zsh/ghostty-integration
 fi
-unset __conda_setup
-# <<< conda initialize <<<
 
+# Kiro CLI post block. Keep at the bottom of this file.
+[[ -f "${HOME}/Library/Application Support/kiro-cli/shell/zshrc.post.zsh" ]] && builtin source "${HOME}/Library/Application Support/kiro-cli/shell/zshrc.post.zsh"
+
+# Modern CLI tools
+source <(fzf --zsh)
+eval "$(zoxide init zsh)"
+eval "$(atuin init zsh)"
+export MANPAGER="sh -c 'col -bx | bat -l man -p'"

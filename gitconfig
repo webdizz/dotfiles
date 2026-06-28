@@ -17,13 +17,10 @@
   editor = vim
   whitespace = fix,-indent-with-non-tab,trailing-space,cr-at-eol
   longpaths = true
+	pager = delta
 
 [push]
   default = matching
-
-[credential]
-	helper = osxkeychain
-
 [hub]
   protocol = https
 
@@ -226,3 +223,7 @@
 	sslVerify = true
 [init]
 	defaultBranch = main
+[credential]
+	helper = osxkeychain
+[interactive]
+	diffFilter = delta --color-only
