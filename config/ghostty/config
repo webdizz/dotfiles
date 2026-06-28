@@ -1,0 +1,69 @@
+# Appearance
+## theme = Ayu Mirage
+## theme = Blue Berry Pie
+## theme = Catppuccin Macchiato
+## theme = Black Metal
+##theme = solarized-dark
+##font-thicken = true
+font-size = 12
+font-family = Monaco
+## Higher contrast overrides
+background = #002B36
+foreground = #839496
+
+## ANSI colors (ported from iTerm2 Solarized Dark)
+palette = 0=#073642
+palette = 1=#DC322F
+palette = 2=#859900
+palette = 3=#B58900
+palette = 4=#268BD2
+palette = 5=#D33682
+palette = 6=#2AA198
+palette = 7=#EEE8D5
+palette = 8=#002B36
+palette = 9=#CB4B16
+palette = 10=#586E75
+palette = 11=#657B83
+palette = 12=#839496
+palette = 13=#6C71C4
+palette = 14=#93A1A1
+palette = 15=#FDF6E3
+
+# Cursor and selection colors (ported from iTerm2)
+cursor-color = #e8eded
+selection-background = #073642
+selection-foreground = #93A1A1
+
+# Window behavior
+window-decoration = true
+macos-titlebar-style = tabs
+
+# Quick terminal toggle
+# Disabled: let macOS use cmd+~ for window switching
+keybind = cmd+backquote=unbind
+
+# Tab navigation
+keybind = cmd+left=previous_tab
+keybind = cmd+right=next_tab
+
+
+# Auto-copy selected text to system clipboard
+copy-on-select = clipboard
+clipboard-trim-trailing-spaces = true
+
+# Mouse
+mouse-hide-while-typing = true
+
+# Scrollback
+scrollback-limit = 10000000
+
+# Restore window state (tabs, splits, paths) on relaunch
+# macOS only; requires shell-integration for working dirs
+window-save-state = always
+
+# Remember last folder for new windows/tabs/splits
+# Explicit zsh instead of detect to ensure integration loads
+shell-integration = zsh
+window-inherit-working-directory = true
+tab-inherit-working-directory = true
+split-inherit-working-directory = true
