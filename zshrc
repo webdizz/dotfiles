@@ -23,8 +23,6 @@ test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell
 
 export PATH="/opt/homebrew/bin:$PATH"
 
-# mise — single version manager for node, java, python, terraform
-eval "$(mise activate zsh)"
 export PATH="${HOME}/dev/.epam-cloud-maestro-cli/bin:$PATH"
 export PATH="${HOME}/.local/bin:$PATH"
 
@@ -70,3 +68,9 @@ source <(fzf --zsh)
 eval "$(zoxide init zsh)"
 eval "$(atuin init zsh)"
 export MANPAGER="sh -c 'col -bx | bat -l man -p'"
+
+# Added by @codemieai/code
+export PATH="/Users/webdizz/.local/share/mise/installs/node/24.15.0/bin:$PATH"
+
+# mise — single version manager for node, java, python, terraform
+eval "$(mise activate zsh)"
