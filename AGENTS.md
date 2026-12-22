@@ -10,7 +10,7 @@ Managed via symlinks from `~/.dotfiles/` to `~/.{file}` using a POSIX shell setu
 - **Shell:** Zsh + [Prezto](https://github.com/sorin-ionescu/prezto) framework
 - **Terminal:** Ghostty (primary), iTerm2 (legacy)
 - **Editor:** Vim (Vundle plugins), Visual Studio Code
-- **Multiplexer:** tmux
+- **Multiplexer:** Rex (already installed; not managed by this repo)
 - **Package manager:** Homebrew + `Brewfile` (kept in separate repo `~/.homebrew-brewfile`)
 - **Version manager:** mise (Node, Java, Python, Terraform)
 - **Window management:** Hammerspoon (custom Lua scripts)
@@ -21,7 +21,7 @@ Managed via symlinks from `~/.dotfiles/` to `~/.{file}` using a POSIX shell setu
 ### Fresh machine installation
 
 ```bash
-# 1. Clone with submodules and symlink dotfiles (also runs script/install-brew if brew is missing)
+# 1. Clone with submodules and symlink dotfiles (also runs script/install-brew: installs brew if missing, pulls the Brewfile repo, runs brew bundle)
 git clone --recursive https://github.com/webdizz/dotfiles ~/.dotfiles
 cd ~/.dotfiles && ./script/setup
 
@@ -116,7 +116,6 @@ Files at the repository root are symlinked to `~/.{filename}` by `script/setup`:
 | `profile` | `~/.profile` | POSIX profile |
 | `gitconfig` | `~/.gitconfig` | Git configuration & extensive aliases |
 | `gitignore` | `~/.gitignore` | Global gitignore |
-| `tmux.conf` | `~/.tmux.conf` | tmux configuration |
 | `vimrc` | `~/.vimrc` | Vim configuration |
 | `condarc` | `~/.condarc` | Conda configuration |
 
@@ -207,9 +206,6 @@ ls -la ~ | grep '\.dotfiles'
 
 # Check Zsh config syntax
 zsh -n ~/.zshrc
-
-# Check tmux config
-tmux source-file ~/.tmux.conf
 
 # Verify Homebrew bundle is valid
 brew bundle check --file=~/.homebrew-brewfile/Brewfile
