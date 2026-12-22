@@ -165,7 +165,16 @@ git submodule update --init --recursive
 ```bash
 # Run macOS system defaults setup
 ./script/macos
+
+# Re-apply even if the script is unchanged (after a macOS update or manual change)
+./script/macos --force
+
+# Test the skip logic (system commands stubbed)
+sh script/test-macos.sh
 ```
+
+A run is skipped when the script's checksum matches the one stored after the last run
+(`~/.local/state/dotfiles/macos.sha256`).
 
 **Requires:** Administrator password. Keep-alive sudo for the duration.
 

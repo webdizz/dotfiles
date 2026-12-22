@@ -2,6 +2,16 @@
 
 #based on https://github.com/mathiasbynens/dotfiles/blob/main/.macos
 
+# Apply only when this script changed since the last run on this machine.
+# --force re-applies, e.g. after a macOS update or a manual settings change.
+STATE_FILE="${XDG_STATE_HOME:-$HOME/.local/state}/dotfiles/macos.sha256"
+CHECKSUM=$(shasum -a 256 "${BASH_SOURCE[0]}" | awk '{print $1}')
+
+if [ "$1" != "--force" ] && [ "$(cat "$STATE_FILE" 2>/dev/null)" = "$CHECKSUM" ]; then
+  echo "MacOS configuration unchanged, skipping (use --force to re-apply)."
+  exit 0
+fi
+
 echo "Perform MacOS configurations..."
 
 # Close any open System Preferences panes, to prevent them from overriding
@@ -11,7 +21,7 @@ osascript -e 'tell application "System Settings" to quit' 2>/dev/null
 osascript -e 'tell application "System Preferences" to quit' 2>/dev/null
 
 # Ask for the administrator password upfront
-sudo -v
+sudo -v || exit 1
 
 # Keep-alive: update existing `sudo` time stamp until `.macos` has finished
 while true; do sudo -n true; sleep 60; kill -0 "$$" || exit; done 2>/dev/null &
@@ -151,5 +161,7 @@ defaults write com.apple.ActivityMonitor IconType -int 5
 for app in "Activity Monitor" "cfprefsd" "Dock" "Finder" "SystemUIServer"; do
   killall "${app}" > /dev/null 2>&1
 done
+
+mkdir -p "$(dirname "$STATE_FILE")" && echo "$CHECKSUM" > "$STATE_FILE"
 
 echo "Done. Some changes (e.g. language, trackpad) require a logout/restart."
