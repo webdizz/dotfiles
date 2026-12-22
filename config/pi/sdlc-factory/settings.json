@@ -9,7 +9,7 @@
     "npm:pi-lens",
     "npm:graphify-pi",
     "git:github.com/obra/superpowers",
-    "../../../dev/projects/sandbox/codemie-public-skills/ai-packages/factory-floor-pi",
+    "~/dev/projects/sandbox/codemie-public-skills/ai-packages/factory-floor-pi",
     "npm:pi-open-tui",
     "npm:pi-provider-kiro",
     "~/.config/pi/kit"

@@ -39,7 +39,6 @@ zstyle ':prezto:load' pmodule \
   'homebrew' \
   'ssh' \
   'docker' \
-  'python' \
   'command-not-found' \
   'history-substring-search' \
   'autosuggestions'
@@ -79,13 +78,6 @@ zstyle ':prezto:module:editor' key-bindings 'emacs'
 
 # Set the search globbing flags.
 # zstyle ':prezto:module:history-substring-search' globbing-flags ''
-
-#
-# Pacman
-#
-
-# Set the Pacman frontend.
-zstyle ':prezto:module:pacman' frontend 'yaourt'
 
 #
 # Prompt
