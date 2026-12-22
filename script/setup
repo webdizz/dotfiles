@@ -14,7 +14,7 @@ for DOTFILE in *; do
   [ -d $DOTFILE ] && DOTFILE="$DOTFILE/"
   DIRFILE="$DOTFILESDIR/$DOTFILE"
 
-  echo $DOTFILE | egrep -q '(^script/$|\.txt$|\.md$|^\.git$|^\.gitmodules$|^\.gitigonre$)' && continue
+  echo $DOTFILE | egrep -q '(^script/$|^docs/$|\.txt$|\.md$|^\.git$|^\.gitmodules$|^\.gitigonre$)' && continue
 
   # Don't install some files unless you're also called Mike.
   if echo $USER | grep -vq 'mike'
@@ -46,6 +46,12 @@ done
 if [ $UNIX ]
 then
   "$DOTFILESDIR/script/install-brew"
+fi
+
+# Link pi profile config (idempotent, non-fatal on failure)
+if [ $UNIX ]
+then
+  "$DOTFILESDIR/script/setup-pi" || echo "WARN: script/setup-pi failed; re-run it manually"
 fi
 
 # Apply macOS system defaults (macOS only; idempotent, non-fatal on failure)

@@ -1,0 +1,44 @@
+#!/bin/sh
+# Link pi profile config from config/pi into ~/.pi/profiles/<name>/.
+# Only single files are linked, so logins, sessions and caches stay local.
+# Safe to re-run; a file that is in the way is renamed to <file>.bak-<time>.
+set -eu
+
+PI_CONFIG="$(cd "$(dirname "$0")/.." && pwd -P)/config/pi"
+STAMP=$(date +%Y%m%d%H%M%S)
+
+link() {
+  source=$1
+  target=$2
+  if [ "$(readlink "$target" || true)" = "$source" ]; then
+    return 0
+  fi
+  mkdir -p "$(dirname "$target")"
+  if [ -e "$target" ] || [ -L "$target" ]; then
+    mv "$target" "$target.bak-$STAMP"
+    echo "backed up $target"
+  fi
+  ln -s "$source" "$target"
+  echo "linked $target"
+}
+
+# link_tree <source dir> <profile dir>
+link_tree() {
+  find "$1" -type f ! -name '.*' | while IFS= read -r file; do
+    link "$file" "$2/${file#"$1"/}"
+  done
+}
+
+for dir in "$PI_CONFIG"/*/; do
+  dir=${dir%/}
+  name=${dir##*/}
+  case $name in shared | kit) continue ;; esac
+  [ -d "$dir" ] || continue
+  link_tree "$PI_CONFIG/shared" "$HOME/.pi/profiles/$name"
+  link_tree "$dir" "$HOME/.pi/profiles/$name"
+done
+
+checkout="$HOME/dev/projects/sandbox/codemie-public-skills/ai-packages/factory-floor-pi"
+if [ ! -d "$checkout" ]; then
+  echo "WARN: $checkout is missing; the sdlc-factory profile needs it"
+fi
