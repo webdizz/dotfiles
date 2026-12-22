@@ -1,0 +1,10 @@
+{
+  "packages": [
+    "npm:pi-permissions",
+    "npm:pi-rtk-optimizer",
+    "npm:pi-headroom",
+    "npm:@pi-unipi/unipi",
+    "npm:pi-lens",
+    "npm:graphify-pi"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(*git push*)",
+      "Bash(*rm -rf *)",
+      "Bash(*sudo *)",
+      "Bash(*| sh*)",
+      "Bash(*| bash*)",
+      "Read(*.env)",
+      "Read(*.env.*)",
+      "Write(*.env)",
+      "Write(*.env.*)",
+      "Edit(*.env)",
+      "Edit(*.env.*)",
+      "Read(*/.ssh/*)",
+      "Read(*/.aws/credentials*)",
+      "Read(*/.pi/agent/auth.json)",
+      "Bash(security *)",
+      "Bash(op *)",
+      "Bash(*env*)",
+      "Bash(printenv*)",
+      "Bash(echo $*)",
+      "Read(*/.kiro/*)",
+      "Read(*/.aws/*)",
+      "Read(*/.ssh/*)",
+      "Bash(cat ~/.kiro/*)",
+      "Bash(cat ~/.aws/*)",
+      "Bash(cat ~/.ssh/*)",
+      "Read(*/.pi/profiles/*/auth.json)",
+      "Read(*/.pi/secrets.zsh)",
+      "Bash(cat *auth.json*)",
+      "Bash(cat *secrets.zsh*)"
+    ]
+  }
+}
