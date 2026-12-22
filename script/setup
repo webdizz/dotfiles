@@ -47,3 +47,9 @@ if [ $UNIX ]
 then
   "$DOTFILESDIR/script/install-brew"
 fi
+
+# Apply macOS system defaults (macOS only; idempotent, non-fatal on failure)
+if [ "$MACOS" ]
+then
+  "$DOTFILESDIR/script/macos" || echo "WARN: script/macos failed; re-run it manually"
+fi
