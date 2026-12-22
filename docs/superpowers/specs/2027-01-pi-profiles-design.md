@@ -32,7 +32,7 @@ pi installs missing npm and git packages on first start. Versions stay unpinned.
 ## Public repo rules
 - `models.json`: every `apiKey` is a `$VAR` reference. One client-specific provider is dropped.
 - Values live in `~/.pi/secrets.zsh` (mode 600, outside the repo), sourced by `zshrc`.
-- `codemie-proxy`: the header comment's internal hostname is removed.
+- `codemie-proxy`: published as is; the proxy hostname in its header comment is public.
 - Own skills are checked for client data before they are added; any doubt means leave out and ask.
 - Never tracked: `auth.json`, `trust.json`, sessions, caches, `npm/`, `git/`, `bin/`.
 - `script/setup` skips `docs/`, otherwise it would link it to `~/.docs`.
@@ -45,4 +45,4 @@ Run `script/setup`, fill in `~/.pi/secrets.zsh`, start each alias once, `/login`
 ## Verification
 - Dry run of `setup-pi` against a temporary `HOME`, twice, to show it is repeatable.
 - `pi list` per profile matches before and after, plus the kit.
-- Staged diff is scanned for literal keys, the internal hostname and client names.
+- Staged diff is scanned for literal keys and client names.
