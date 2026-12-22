@@ -1,0 +1,37 @@
+{
+  "packages": [
+    "npm:@pi-unipi/kanboard",
+    "npm:@pi-unipi/input-shortcuts",
+    "npm:@pi-unipi/ask-user",
+    "npm:pi-headroom",
+    "npm:pi-rtk-optimizer",
+    "npm:pi-permissions",
+    "npm:pi-lens",
+    "npm:graphify-pi",
+    "git:github.com/obra/superpowers",
+    "../../../dev/projects/sandbox/codemie-public-skills/ai-packages/factory-floor-pi",
+    "npm:pi-open-tui",
+    "npm:pi-provider-kiro",
+    "~/.config/pi/kit"
+  ],
+  "lastChangelogVersion": "1.10.0",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-rtk-optimizer\",\"scope\":\"user\"}": "0.9.0",
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.7.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
+    "{\"source\":\"npm:pi-open-tui\",\"scope\":\"user\"}": "0.4.10"
+  },
+  "showHardwareCursor": true,
+  "defaultProvider": "kiro",
+  "defaultModel": "claude-haiku-5-5",
+  "enabledModels": [
+    "kiro/claude-haiku-5-5",
+    "kiro/claude-sonnet-5-5",
+    "kiro/claude-opus-5-5",
+    "anthropic/claude-haiku-5-5",
+    "anthropic/claude-opus-5-5",
+    "anthropic/claude-sonnet-5-5",
+    "anthropic/claude-opus-5-6",
+    "anthropic/claude-sonnet-5-6"
+  ]
+}
