@@ -7,13 +7,14 @@ Usage
 ========
 
 ```bash
-# 1. Clone recursively (submodules: zprezto, Vundle) and symlink dotfiles
+# 1. Clone recursively (submodules: zprezto, Vundle) and symlink dotfiles.
+#    If Homebrew is missing, setup also installs it, clones the Brewfile repo
+#    to ~/.homebrew-brewfile (Ubuntu: ~/.linuxbrew-brewfile) and runs `brew bundle`.
 git clone --recursive https://github.com/webdizz/dotfiles ~/.dotfiles
 cd ~/.dotfiles && ./script/setup
 
 # 2. Post-setup (idempotent). Installs, in order:
-#    - Homebrew (if missing) + Brewfile repo cloned to ~/.homebrew-brewfile
-#      (Ubuntu: ~/.linuxbrew-brewfile) + `brew bundle`
+#    - Homebrew + Brewfile packages (re-synced via script/install-brew)
 #    - language runtimes via `mise install`
 #    - VS Code extensions, macOS defaults, Vim plugins
 ./script/strap-after-setup
