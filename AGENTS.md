@@ -238,5 +238,5 @@ brew bundle check --file=Brewfile
 
 - `gitconfig` contains `excludesfile` pointing to `/opt/boxen/config/git/gitignore` (legacy Boxen path)
 - Git credential helper uses `osxkeychain` on macOS
-- `zshenv` and `zshrc` are frequently modified by external tools (Kiro CLI, SDKMAN, Conda) — review automated blocks before committing
+- `zshenv` and `zshrc` are frequently modified by external tools (Kiro CLI, Conda) — review automated blocks before committing
 - Do **not** commit personal secrets; `gitconfig-user` is intentionally skipped by `script/setup` for non-`mike` users

@@ -3,7 +3,12 @@
 
 cd $(dirname $0)/..
 
-script/install_java_eco.sh
+# Language runtimes (Node, Java, Python, Terraform) via mise
+if command -v mise > /dev/null 2>&1; then
+    mise install
+else
+    echo "mise not found; run 'brew bundle' first"
+fi
 
 if [ "$(uname 2> /dev/null)" != "Linux" ]; then
     # MacOS related 
