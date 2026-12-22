@@ -19,7 +19,6 @@ if [ -d '/usr/local/opt/mysql-client/bin' ]; then export PATH="/usr/local/opt/my
 
 
 
-test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
 
 export PATH="/opt/homebrew/bin:$PATH"
 

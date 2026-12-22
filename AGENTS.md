@@ -8,7 +8,7 @@ Managed via symlinks from `~/.dotfiles/` to `~/.{file}` using a POSIX shell setu
 **Key technologies & tools:**
 
 - **Shell:** Zsh + [Prezto](https://github.com/sorin-ionescu/prezto) framework
-- **Terminal:** Ghostty (primary), iTerm2 (legacy)
+- **Terminal:** Ghostty
 - **Editor:** Vim (Vundle plugins), Visual Studio Code
 - **Multiplexer:** Rex (already installed; not managed by this repo)
 - **Package manager:** Homebrew + `Brewfile` (kept in separate repo `~/.homebrew-brewfile`)
@@ -127,7 +127,6 @@ Files at the repository root are symlinked to `~/.{filename}` by `script/setup`:
 | `zprezto/` | `~/.zprezto` | Prezto framework (git submodule) |
 | `vim/` | `~/.vim` | Vim colors, bundles |
 | `hammerspoon/` | `~/.hammerspoon` | Window management Lua scripts |
-| `iterm2/` | `~/.iterm2` | iTerm2 profiles & settings |
 | `vscode/` | `~/.vscode` | VS Code settings |
 | `jupyter/` | `~/.jupyter` | JupyterLab settings |
 | `karabiner.d/` | `~/.karabiner.d` | Karabiner configuration |
