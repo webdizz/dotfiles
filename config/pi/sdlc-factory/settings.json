@@ -11,7 +11,8 @@
     "git:github.com/obra/superpowers",
     "../../../dev/projects/sandbox/codemie-public-skills/ai-packages/factory-floor-pi",
     "npm:pi-open-tui",
-    "npm:pi-provider-kiro"
+    "npm:pi-provider-kiro",
+    "~/.config/pi/kit"
   ],
   "lastChangelogVersion": "1.10.0",
   "extensionChangelogVersions": {

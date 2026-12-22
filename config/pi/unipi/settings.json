@@ -5,6 +5,7 @@
     "npm:pi-headroom",
     "npm:@pi-unipi/unipi",
     "npm:pi-lens",
-    "npm:graphify-pi"
+    "npm:graphify-pi",
+    "~/.config/pi/kit"
   ]
 }

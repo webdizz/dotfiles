@@ -227,3 +227,19 @@ brew bundle check --file=~/.homebrew-brewfile/Brewfile
 - Git credential helper uses `osxkeychain` on macOS
 - `zshenv` and `zshrc` are frequently modified by external tools (Kiro CLI, Conda) — review automated blocks before committing
 - Do **not** commit personal secrets; `gitconfig-user` is intentionally skipped by `script/setup` for non-`mike` users
+
+## Pi profiles
+
+The `sdlc-factory`, `superpowers` and `unipi` pi profiles are tracked in `config/pi/`
+(aliases in `zsh/aliases.zsh`). The default `~/.pi/agent` profile is not tracked.
+
+- `config/pi/<profile>/` — per-profile files; `config/pi/shared/` — `models.json` and `permissions.json` for all
+- `config/pi/kit/` — local pi package with own extensions and skills, listed in each profile's `settings.json`
+- `script/setup-pi` — links the files into `~/.pi/profiles/<name>/` (run by `script/setup`; test: `sh script/test-setup-pi.sh`)
+
+New machine: run `script/setup`, create `~/.pi/secrets.zsh` (mode 600) exporting
+`LITELLM_LOCAL_API_KEY` and `LITELLM_OPENROUTER_API_KEY`, start each alias once, then `/login`.
+The `sdlc-factory` profile also needs the `codemie-public-skills` checkout under `~/dev/projects/sandbox/`.
+
+This repo is public: `apiKey` values in `models.json` must stay `$VAR` references, and no client names.
+pi writes to `settings.json`, so review its diff before committing.
