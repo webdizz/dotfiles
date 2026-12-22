@@ -1,9 +1,9 @@
 # Solarized Dark theme (converted from iTerm2)
-background = #002B36
-foreground = #839496
-cursor-color = #839496
-selection-background = #073642
-selection-foreground = #93A1A1
+background = #073642
+foreground = #EEE8D5
+cursor-color = #EEE8D5
+selection-background = #586E75
+selection-foreground = #FDF6E3
 palette = 0=#073642
 palette = 1=#DC322F
 palette = 2=#859900

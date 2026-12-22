@@ -8,8 +8,8 @@
 font-size = 12
 font-family = Monaco
 ## Higher contrast overrides
-background = #002B36
-foreground = #839496
+background = #073642
+foreground = #EEE8D5
 
 ## ANSI colors (ported from iTerm2 Solarized Dark)
 palette = 0=#073642
@@ -31,12 +31,16 @@ palette = 15=#FDF6E3
 
 # Cursor and selection colors (ported from iTerm2)
 cursor-color = #e8eded
-selection-background = #073642
-selection-foreground = #93A1A1
+selection-background = #586E75
+selection-foreground = #FDF6E3
 
 # Window behavior
 window-decoration = true
 macos-titlebar-style = tabs
+macos-option-as-alt = true
+
+# Inactive split panes: default 0.7 dims them heavily; 0.85 keeps them readable
+unfocused-split-opacity = 0.85
 
 # Quick terminal toggle
 # Disabled: let macOS use cmd+~ for window switching
