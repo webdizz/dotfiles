@@ -6,7 +6,9 @@ echo "Perform MacOS configurations..."
 
 # Close any open System Preferences panes, to prevent them from overriding
 # settings we’re about to change
-osascript -e 'tell application "System Preferences" to quit'
+# (named "System Settings" on macOS 13+, "System Preferences" before)
+osascript -e 'tell application "System Settings" to quit' 2>/dev/null
+osascript -e 'tell application "System Preferences" to quit' 2>/dev/null
 
 # Ask for the administrator password upfront
 sudo -v
@@ -136,3 +138,13 @@ defaults write com.apple.dock wvous-bl-modifier -int 0
 
 # Visualize CPU usage in the Activity Monitor Dock icon
 defaults write com.apple.ActivityMonitor IconType -int 5
+
+###############################################################################
+# Restart affected applications                                               #
+###############################################################################
+
+for app in "Activity Monitor" "cfprefsd" "Dock" "Finder" "SystemUIServer"; do
+  killall "${app}" > /dev/null 2>&1
+done
+
+echo "Done. Some changes (e.g. language, trackpad) require a logout/restart."

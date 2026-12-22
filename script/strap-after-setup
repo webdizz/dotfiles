@@ -16,7 +16,7 @@ fi
 if [ "$(uname 2> /dev/null)" != "Linux" ]; then
     # MacOS related 
 	script/install-vscode-extensions
-	script/macos
+	# script/macos is already applied by script/setup
 else
 	# Nothing here for Linux for now
 	echo "Nothing to install for Linux yet"
