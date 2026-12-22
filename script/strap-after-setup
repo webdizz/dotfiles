@@ -1,13 +1,16 @@
 #!/bin/sh
-# Run by Strap after installing Brewfile dependencies
+# Post-setup: Homebrew + Brewfile, language runtimes, editor/OS config
 
 cd $(dirname $0)/..
+
+# Homebrew, Brewfile repo and packages (provides mise, vim, etc.)
+script/install-brew || exit 1
 
 # Language runtimes (Node, Java, Python, Terraform) via mise
 if command -v mise > /dev/null 2>&1; then
     mise install
 else
-    echo "mise not found; run 'brew bundle' first"
+    echo "mise not found; check the Brewfile installed it"
 fi
 
 if [ "$(uname 2> /dev/null)" != "Linux" ]; then
