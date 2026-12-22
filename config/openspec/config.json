@@ -1,0 +1,19 @@
+{
+  "featureFlags": {},
+  "profile": "custom",
+  "delivery": "both",
+  "telemetry": {
+    "noticeSeen": true,
+    "anonymousId": "bcd97897-fb66-4609-bdad-ea9c629382ae"
+  },
+  "workflows": [
+    "propose",
+    "explore",
+    "new",
+    "apply",
+    "update",
+    "sync",
+    "archive",
+    "verify"
+  ]
+}
