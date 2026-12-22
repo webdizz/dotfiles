@@ -243,3 +243,6 @@ The `sdlc-factory` profile also needs the `codemie-public-skills` checkout under
 
 This repo is public: `apiKey` values in `models.json` must stay `$VAR` references, and no client names.
 pi writes to `settings.json`, so review its diff before committing.
+
+`pi-rtk-optimizer` replaces its link with a plain file when you change its settings. Before re-running
+`script/setup-pi`, copy that `extensions/pi-rtk-optimizer/config.json` back into `config/pi/<profile>/`.
