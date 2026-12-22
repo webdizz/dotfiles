@@ -1,0 +1,23 @@
+# Default options for ripgrep
+# https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md#configuration-file
+
+# Search hidden files/directories by default (still respects .gitignore)
+--hidden
+
+# Exclude .git directory from results even with --hidden
+--glob=!.git/
+
+# Smart case: insensitive unless pattern contains uppercase
+--smart-case
+
+# Follow symlinks
+--follow
+
+# Limit columns to avoid flooding terminal with minified files
+--max-columns=150
+--max-columns-preview
+
+# Include common file types that are sometimes missed
+--type-add=web:*.{html,css,scss,sass,less,js,jsx,ts,tsx,vue,svelte}
+--type-add=config:*.{toml,yaml,yml,json,ini,conf,config}
+--type-add=docs:*.{md,mdx,rst,txt}

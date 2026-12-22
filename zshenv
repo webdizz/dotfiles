@@ -73,3 +73,10 @@ TMPPREFIX="${TMPDIR%/}/zsh"
 if [[ ! -d "$TMPPREFIX" ]]; then
   mkdir -p "$TMPPREFIX"
 fi
+
+#
+# ripgrep
+#
+
+export RIPGREP_CONFIG_PATH="$HOME/.ripgreprc"
+

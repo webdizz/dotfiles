@@ -1,3 +1,7 @@
+
+# Added by Kiro CLI
+case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="${PATH:+$PATH:}$HOME/.local/bin" ;; esac
+
 #
 # Executes commands at login pre-zshrc.
 #
@@ -27,3 +31,5 @@ else
 fi
 
 export LC_ALL="en_US.UTF-8"
+
+

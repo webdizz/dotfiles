@@ -1,0 +1,299 @@
+{
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "cline",
+    "codex",
+    "cursor",
+    "droid",
+    "fx",
+    "gemini-cli",
+    "github-copilot",
+    "kilo",
+    "kimi-code-cli",
+    "opencode",
+    "pi",
+    "warp",
+    "zed",
+    "antigravity",
+    "antigravity-cli",
+    "kiro-cli"
+  ],
+  "skills": {
+    "agent-browser": {
+      "commit": "0a923358ea989d7602f0d06507ad3447c62ffe9b",
+      "installedAt": "2026-03-25T15:47:45.362Z",
+      "skillFolderHash": "d75a393c9a371295c6d6be46c34938e76ef21184",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-browser.git",
+      "updatedAt": "2026-11-24T15:39:21.400Z"
+    },
+    "architecture-blueprint-generator": {
+      "installedAt": "2026-04-01T23:28:40.277Z",
+      "skillFolderHash": "85df2c5df09933ba0cf7b1e3b39469d4437c8d95",
+      "skillPath": "skills/architecture-blueprint-generator/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/awesome-copilot.git",
+      "updatedAt": "2026-04-01T23:28:40.277Z"
+    },
+    "architecture-designer": {
+      "commit": "d98d06edb54c25cfb94017c0ef830342a34a43ba",
+      "installedAt": "2026-04-01T23:31:32.021Z",
+      "skillFolderHash": "d9baa48932919d8db398cfc0953b3ec07b08356e",
+      "skillPath": "plugin/skills/architecture-designer/SKILL.md",
+      "source": "jeffallan/claude-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jeffallan/claude-skills.git",
+      "updatedAt": "2026-11-24T15:39:22.952Z"
+    },
+    "architecture-patterns": {
+      "commit": "c96b5f6552dba32e4492307493ee613581430715",
+      "installedAt": "2026-04-01T23:27:38.491Z",
+      "skillFolderHash": "fbfa8a9928a0281821fe3fd088ed5ee002accc7c",
+      "skillPath": "plugins/backend-development/skills/architecture-patterns/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "updatedAt": "2026-11-24T15:39:22.612Z"
+    },
+    "chrome-devtools": {
+      "installedAt": "2026-06-12T13:27:24.834Z",
+      "skillFolderHash": "1425ccd89c83988f6bdbc9e801f81e9f1faf86ea",
+      "skillPath": "skills/chrome-devtools/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/awesome-copilot.git",
+      "updatedAt": "2026-06-12T13:27:24.834Z"
+    },
+    "code-philosophy": {
+      "installedAt": "2026-04-28T16:41:20.219Z",
+      "skillFolderHash": "27fe1335653c55aa6fc8fe06d91d4e8c197bce9c",
+      "skillPath": "src/skill/code-philosophy/SKILL.md",
+      "source": "kdcokenny/opencode-workspace",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kdcokenny/opencode-workspace.git",
+      "updatedAt": "2026-04-28T16:41:20.219Z"
+    },
+    "code-reviewer": {
+      "installedAt": "2026-04-28T22:26:07.210Z",
+      "skillFolderHash": "e580e60f488d74811fbec80427183553295d7ceb",
+      "skillPath": ".gemini/skills/code-reviewer/SKILL.md",
+      "source": "google-gemini/gemini-cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/google-gemini/gemini-cli.git",
+      "updatedAt": "2026-04-28T22:26:07.210Z"
+    },
+    "create-agentsmd": {
+      "installedAt": "2026-06-12T13:39:36.162Z",
+      "skillFolderHash": "290ab8ae85ba8695e9bceb674e74177e76f8633d",
+      "skillPath": "skills/create-agentsmd/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/awesome-copilot.git",
+      "updatedAt": "2026-06-12T13:39:36.162Z"
+    },
+    "create-architectural-decision-record": {
+      "installedAt": "2026-04-01T23:29:40.178Z",
+      "skillFolderHash": "b7a90ff5b56ab9cdc674cee2c415bee46cbbf394",
+      "skillPath": "skills/create-architectural-decision-record/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/awesome-copilot.git",
+      "updatedAt": "2026-06-12T13:40:43.389Z"
+    },
+    "create-readme": {
+      "installedAt": "2026-06-12T13:42:05.014Z",
+      "skillFolderHash": "f65537a3461b663121fe195697979c17a8004ea5",
+      "skillPath": "skills/create-readme/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/awesome-copilot.git",
+      "updatedAt": "2026-06-12T13:42:05.014Z"
+    },
+    "create-technical-spike": {
+      "installedAt": "2026-06-12T13:46:42.699Z",
+      "skillFolderHash": "65f850071712386064b40c0bddef0e06c922604d",
+      "skillPath": "skills/create-technical-spike/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/awesome-copilot.git",
+      "updatedAt": "2026-06-12T13:46:42.699Z"
+    },
+    "fastmcp-server": {
+      "installedAt": "2026-04-28T22:49:26.570Z",
+      "skillFolderHash": "7d288134be27f8398e5fe5c6e3d96046476d1378",
+      "skillPath": "cli-tool/components/skills/development/fastmcp-server/SKILL.md",
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/davila7/claude-code-templates.git",
+      "updatedAt": "2026-04-28T22:49:26.570Z"
+    },
+    "find-skills": {
+      "installedAt": "2026-02-03T15:35:54.482Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-08-19T22:40:45.256Z"
+    },
+    "frontend-design": {
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "installedAt": "2026-03-25T15:46:21.952Z",
+      "skillFolderHash": "d79e2a5bb4df4a386c2adcdd9ab8709bba28c3f6",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-11-24T15:39:21.364Z"
+    },
+    "karpathy-guidelines": {
+      "installedAt": "2026-02-03T15:35:43.650Z",
+      "skillFolderHash": "e119339197d600aa39a24fd7a95c946800c9c949",
+      "skillPath": "skills/karpathy-guidelines/SKILL.md",
+      "source": "forrestchang/andrej-karpathy-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/forrestchang/andrej-karpathy-skills.git",
+      "updatedAt": "2026-04-28T22:47:34.254Z"
+    },
+    "langgraph-agent-patterns": {
+      "installedAt": "2026-04-28T22:46:31.442Z",
+      "skillFolderHash": "8253ed00bbed950c04ebf3a29e1a28faa35aba2e",
+      "skillPath": "skills/langgraph-agent-patterns/SKILL.md",
+      "source": "lubu-labs/langchain-agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/lubu-labs/langchain-agent-skills.git",
+      "updatedAt": "2026-04-28T22:46:31.442Z"
+    },
+    "mermaid-diagrams": {
+      "installedAt": "2026-04-02T00:51:35.684Z",
+      "skillFolderHash": "1b7a962715838d762fe4b34701d797d1d57496cd",
+      "skillPath": "skills/mermaid-diagrams/SKILL.md",
+      "source": "softaworks/agent-toolkit",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit.git",
+      "updatedAt": "2026-04-02T00:51:35.684Z"
+    },
+    "microsoft-foundry": {
+      "installedAt": "2026-10-15T15:40:40.624Z",
+      "skillFolderHash": "",
+      "skillPath": ".github/plugins/azure-skills/skills/microsoft-foundry/SKILL.md",
+      "source": "microsoft/azure-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/microsoft/azure-skills.git",
+      "updatedAt": "2026-11-17T12:29:14.700Z"
+    },
+    "multi-cloud-architecture": {
+      "commit": "c96b5f6552dba32e4492307493ee613581430715",
+      "installedAt": "2026-04-14T16:34:17.908Z",
+      "skillFolderHash": "b4a5331bdf9d2d5ac7e8052b297180a5cabfaf49",
+      "skillPath": "plugins/cloud-infrastructure/skills/multi-cloud-architecture/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "updatedAt": "2026-11-24T15:39:22.825Z"
+    },
+    "openspec-buddy": {
+      "commit": "0bba7b3dd273eae8f5fbf6e916b81d028197747a",
+      "installedAt": "2026-08-06T18:27:59.978Z",
+      "skillFolderHash": "d4626ef4ccf6bc53e4d33e0d686da7ad83896829",
+      "skillPath": "skills/openspec-buddy/SKILL.md",
+      "source": "yong-wei/openspec-buddy",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/yong-wei/openspec-buddy.git",
+      "updatedAt": "2026-11-24T15:39:24.310Z"
+    },
+    "postgresql-code-review": {
+      "installedAt": "2026-06-12T13:48:43.847Z",
+      "skillFolderHash": "5e41d23340dfe6988fc87a727083d1cd30bc1b1c",
+      "skillPath": "skills/postgresql-code-review/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/awesome-copilot.git",
+      "updatedAt": "2026-06-12T13:48:43.847Z"
+    },
+    "postgresql-optimization": {
+      "commit": "c6c7ee0fccacd621aa968a4aa2a486caafe6e794",
+      "installedAt": "2026-06-12T13:57:55.932Z",
+      "skillFolderHash": "48110e755ae7ab242063da6bd4f126867d358c34",
+      "skillPath": "skills/postgresql-optimization/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/awesome-copilot.git",
+      "updatedAt": "2026-12-01T12:42:47.880Z"
+    },
+    "python-performance-optimization": {
+      "commit": "c96b5f6552dba32e4492307493ee613581430715",
+      "installedAt": "2026-03-25T22:50:51.500Z",
+      "skillFolderHash": "e1a8f5cc94595ef2ff185c69e6e3d39f5a01f966",
+      "skillPath": "plugins/python-development/skills/python-performance-optimization/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "updatedAt": "2026-11-24T15:39:22.353Z"
+    },
+    "security-audit": {
+      "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+      "installedAt": "2026-12-01T12:28:27.855Z",
+      "skillFolderHash": "ccbc33ed119b28c3ef7b44a7e2081ab191ad63af",
+      "skillPath": "skills/security-audit/SKILL.md",
+      "source": "cloudflare/security-audit-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cloudflare/security-audit-skill.git",
+      "updatedAt": "2026-12-02T17:48:48.871Z"
+    },
+    "skill-creator": {
+      "installedAt": "2026-02-03T15:53:48.975Z",
+      "skillFolderHash": "3cf9a8db32597ba3e24b584a3d696f4e11c7d7b6",
+      "skillPath": "skills/skill-creator/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-06-12T13:10:19.740Z"
+    },
+    "supabase-postgres-best-practices": {
+      "installedAt": "2026-02-03T15:55:38.112Z",
+      "skillFolderHash": "27bde25111c4cd5e6f803fc9db5fbffe27bb26cf",
+      "skillPath": "skills/supabase-postgres-best-practices/SKILL.md",
+      "source": "supabase/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/supabase/agent-skills.git",
+      "updatedAt": "2026-08-19T22:40:47.260Z"
+    },
+    "ui-ux-pro-max": {
+      "commit": "a45cc5703bdfaa7899fa09143892b563eb1c7ccc",
+      "installedAt": "2026-03-25T16:05:38.815Z",
+      "skillFolderHash": "b20a1c148266f02d2ff8b282723845207847901d",
+      "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "updatedAt": "2026-12-01T12:42:47.505Z"
+    },
+    "vercel-react-best-practices": {
+      "installedAt": "2026-03-25T15:45:46.342Z",
+      "skillFolderHash": "343db72180d05814949fef7d46be96b5c6ee86b3",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
+      "updatedAt": "2026-06-12T13:10:23.822Z"
+    },
+    "web-design-guidelines": {
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "installedAt": "2026-03-25T15:46:39.225Z",
+      "skillFolderHash": "8ff770c9b25b9fdb5a97503fc98d86b723813031",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
+      "updatedAt": "2026-11-24T15:39:21.386Z"
+    }
+  },
+  "version": 3
+}

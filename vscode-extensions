@@ -29,3 +29,5 @@ esbenp.prettier-vscode
 formulahendry.terminal
 dbaeumer.vscode-eslint
 ms-mssql.mssql
+hashicorp.terraform
+azuretools.vscode-apimanagement

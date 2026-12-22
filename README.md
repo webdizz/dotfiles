@@ -6,12 +6,19 @@ dotfiles
 Usage
 ========
 
-It's better to clone with recursive option to not to forget about git submodules:
-
 ```bash
-    git clone --recursive https://github.com/webdizz/dotfiles .dotfiles
-    cd .dotfiles && ./script/setup
-    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)" # for Ubuntu
-    git clone https://github.com/webdizz/homebrew-brewfile ~/.homebrew-brewfile # for Ubuntu https://github.com/webdizz/linuxbrew-brewfile ~/.linuxbrew-brewfile
-    cd ~/[.linuxbrew-brewfile|.homebrew-brewfile] && brew bundle
+# 1. Clone recursively (submodules: zprezto, Vundle) and symlink dotfiles
+git clone --recursive https://github.com/webdizz/dotfiles ~/.dotfiles
+cd ~/.dotfiles && ./script/setup
+
+# 2. Post-setup (idempotent). Installs, in order:
+#    - Homebrew (if missing) + Brewfile repo cloned to ~/.homebrew-brewfile
+#      (Ubuntu: ~/.linuxbrew-brewfile) + `brew bundle`
+#    - language runtimes via `mise install`
+#    - VS Code extensions, macOS defaults, Vim plugins
+./script/strap-after-setup
 ```
+
+The Brewfile lives in a separate repo:
+[homebrew-brewfile](https://github.com/webdizz/homebrew-brewfile) (macOS),
+[linuxbrew-brewfile](https://github.com/webdizz/linuxbrew-brewfile) (Ubuntu).
