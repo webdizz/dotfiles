@@ -6,12 +6,23 @@ dotfiles
 Usage
 ========
 
-It's better to clone with recursive option to not to forget about git submodules:
+Order matters: Homebrew and the Brewfile come first, because `script/strap-after-setup`
+relies on tools they install (e.g. `mise` for Node/Java/Python/Terraform).
+The Brewfile lives in a separate repo, not in this one.
 
 ```bash
-    git clone --recursive https://github.com/webdizz/dotfiles .dotfiles
-    cd .dotfiles && ./script/setup
-    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)" # for Ubuntu
-    git clone https://github.com/webdizz/homebrew-brewfile ~/.homebrew-brewfile # for Ubuntu https://github.com/webdizz/linuxbrew-brewfile ~/.linuxbrew-brewfile
-    cd ~/[.linuxbrew-brewfile|.homebrew-brewfile] && brew bundle
+# 1. Install Homebrew (macOS; on Ubuntu this installs Linuxbrew)
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
+
+# 2. Clone the Brewfile repo and install packages
+#    (Ubuntu: https://github.com/webdizz/linuxbrew-brewfile ~/.linuxbrew-brewfile)
+git clone https://github.com/webdizz/homebrew-brewfile ~/.homebrew-brewfile
+cd ~/.homebrew-brewfile && brew bundle
+
+# 3. Clone dotfiles recursively (submodules: zprezto, Vundle) and symlink them
+git clone --recursive https://github.com/webdizz/dotfiles ~/.dotfiles
+cd ~/.dotfiles && ./script/setup
+
+# 4. Post-setup: mise install, VS Code extensions, macOS defaults, Vim plugins
+./script/strap-after-setup
 ```

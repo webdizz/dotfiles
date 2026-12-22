@@ -11,7 +11,7 @@ Managed via symlinks from `~/.dotfiles/` to `~/.{file}` using a POSIX shell setu
 - **Terminal:** Ghostty (primary), iTerm2 (legacy)
 - **Editor:** Vim (Vundle plugins), Visual Studio Code
 - **Multiplexer:** tmux
-- **Package manager:** Homebrew + `Brewfile`
+- **Package manager:** Homebrew + `Brewfile` (kept in separate repo `~/.homebrew-brewfile`)
 - **Version manager:** mise (Node, Java, Python, Terraform)
 - **Window management:** Hammerspoon (custom Lua scripts)
 - **Keyboard customization:** Karabiner-Elements
@@ -29,10 +29,11 @@ cd ~/.dotfiles
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
 
 # 3. Install Brewfile dependencies
-cd ~/.dotfiles && brew bundle
+git clone https://github.com/webdizz/homebrew-brewfile ~/.homebrew-brewfile
+cd ~/.homebrew-brewfile && brew bundle
 
 # 4. Run the dotfiles setup (creates symlinks to ~)
-./script/setup
+cd ~/.dotfiles && ./script/setup
 
 # 5. Post-setup (macOS system defaults, VS Code extensions, Vim plugins, etc.)
 ./script/strap-after-setup
@@ -43,17 +44,18 @@ cd ~/.dotfiles && brew bundle
 ```bash
 cd ~/.dotfiles
 git pull --recurse-submodules
-./script/setup
+cd ~/.dotfiles && ./script/setup
 ```
 
 ### Homebrew dependency management
 
 ```bash
 # Install all packages from Brewfile
-cd ~/.dotfiles && brew bundle
+git clone https://github.com/webdizz/homebrew-brewfile ~/.homebrew-brewfile
+cd ~/.homebrew-brewfile && brew bundle
 
 # Update Brewfile after installing new packages
-brew bundle dump --describe --force --file=Brewfile
+brew bundle dump --describe --force --file=~/.homebrew-brewfile/Brewfile
 ```
 
 ## Development Workflow
@@ -125,7 +127,6 @@ Files at the repository root are symlinked to `~/.{filename}` by `script/setup`:
 | `gitignore` | `~/.gitignore` | Global gitignore |
 | `tmux.conf` | `~/.tmux.conf` | tmux configuration |
 | `vimrc` | `~/.vimrc` | Vim configuration |
-| `Brewfile` | `~/.Brewfile` | Homebrew package declarations |
 | `condarc` | `~/.condarc` | Conda configuration |
 
 ### Directories
@@ -220,7 +221,7 @@ zsh -n ~/.zshrc
 tmux source-file ~/.tmux.conf
 
 # Verify Homebrew bundle is valid
-brew bundle check --file=Brewfile
+brew bundle check --file=~/.homebrew-brewfile/Brewfile
 ```
 
 ## Troubleshooting
@@ -230,7 +231,6 @@ brew bundle check --file=Brewfile
 | `~/.zshrc` not loading Prezto | Ensure `zprezto` submodule is initialized: `git submodule update --init --recursive` |
 | Vim plugins missing | Run `vim +PluginInstall +qall` |
 | Homebrew not found | Ensure `/opt/homebrew/bin` is in PATH (M1/Apple Silicon) |
-| `~/.Brewfile` not used | `brew bundle` looks for `Brewfile` in current directory; from `~/.dotfiles` run `brew bundle` |
 | Ghostty config not applied | Config lives in `~/.config/ghostty/config` (symlinked from `config/ghostty/`) |
 | Hammerspoon not responding | Reload with `hyper + 0` or via Hammerspoon menu |
 
