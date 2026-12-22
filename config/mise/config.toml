@@ -1,0 +1,5 @@
+[tools]
+node = "26.15.1"
+java = "corretto-17"
+terraform = "1.9.5"
+python = "3.14"

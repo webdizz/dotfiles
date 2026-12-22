@@ -1,0 +1,19 @@
+{
+  "migrated_version": "3.0.0",
+  "finalized": false,
+  "appliedAt": "2026-12-22T11:22:35.609Z",
+  "log": [
+    {
+      "action": "skipped:missing",
+      "from": "/Users/webdizz/.dotfiles/.unipi/config/compactor.json"
+    },
+    {
+      "action": "skipped:missing",
+      "from": "/Users/webdizz/.dotfiles/.unipi/fusion-preset.json"
+    },
+    {
+      "action": "skipped:missing",
+      "from": "/Users/webdizz/.dotfiles/.unipi/config/background-tasks.json"
+    }
+  ]
+}

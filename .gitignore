@@ -6,3 +6,15 @@ vscode/extensions
 *~
 
 jupyter/migrated
+
+# Runtime/cache/credential-bearing app state
+.DS_Store
+config/gcloud/
+config/browseruse/
+config/claude/
+config/opencode/
+config/herdr/
+config/mole/
+config/rex/
+vscode/agent-plugins/
+vim/.netrwhist
