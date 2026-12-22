@@ -1,0 +1,18 @@
+#!/bin/sh
+# Install the Headroom proxy CLI used by the pi-headroom extension.
+# Uses uv (from the Brewfile) with a pinned Python 3.14 and a pinned headroom-ai
+# version, because the Python 3.15 build fails (fastuuid/PyO3 max is 3.14).
+# pi-headroom finds `headroom` on PATH and then never pip-installs at session start.
+# Safe to re-run; non-fatal when uv is missing.
+set -eu
+
+HEADROOM_VERSION=0.46.0
+PYTHON_VERSION=3.14
+
+if ! command -v uv >/dev/null 2>&1; then
+  echo "WARN: uv not found; install it via the Brewfile (brew bundle) and re-run script/setup-headroom"
+  exit 0
+fi
+
+uv tool install --python "$PYTHON_VERSION" "headroom-ai[proxy]==$HEADROOM_VERSION"
+command -v headroom >/dev/null 2>&1 || echo "WARN: headroom not on PATH; check that ~/.local/bin is on PATH"

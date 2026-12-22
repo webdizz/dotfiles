@@ -236,9 +236,11 @@ The `sdlc-factory`, `superpowers` and `unipi` pi profiles are tracked in `config
 - `config/pi/<profile>/` — per-profile files; `config/pi/shared/` — `models.json` and `permissions.json` for all
 - `config/pi/kit/` — local pi package with own extensions and skills, listed in each profile's `settings.json`
 - `script/setup-pi` — links the files into `~/.pi/profiles/<name>/` (run by `script/setup`; test: `sh script/test-setup-pi.sh`)
+- `script/setup-codemie` — installs the pinned CodeMie CLI (`npm -g`) for the kit's `codemie-proxy` extension (run by `script/setup-pi`; bump `CODEMIE_VERSION` to upgrade)
 
 New machine: run `script/setup`, create `~/.pi/secrets.zsh` (mode 600) exporting
 `LITELLM_LOCAL_API_KEY` and `LITELLM_OPENROUTER_API_KEY`, start each alias once, then `/login`.
+For CodeMie models, run `codemie setup` once, then `codemie proxy start`.
 The `sdlc-factory` profile also needs the `codemie-public-skills` checkout under `~/dev/projects/sandbox/`.
 
 This repo is public: `apiKey` values in `models.json` must stay `$VAR` references, and no client names.

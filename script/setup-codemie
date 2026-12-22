@@ -1,0 +1,20 @@
+#!/bin/sh
+# Install the CodeMie CLI used by the pi codemie-proxy extension
+# (config/pi/kit/extensions/codemie-proxy). Global npm install, pinned version.
+# Safe to re-run; non-fatal when npm is missing.
+# Login stays per machine in ~/.codemie (run `codemie setup` once).
+set -eu
+
+CODEMIE_VERSION=0.17.9
+PACKAGE="@codemieai/code@$CODEMIE_VERSION"
+
+if ! command -v npm >/dev/null 2>&1; then
+  echo "WARN: npm not found; install Node (>=20) and re-run script/setup-codemie"
+  exit 0
+fi
+
+if ! npm ls -g "$PACKAGE" --depth=0 >/dev/null 2>&1; then
+  # npm blocks install scripts by default; keytar (credential storage) needs its own
+  npm install -g "$PACKAGE" \
+    --allow-scripts=@codemieai/code,@codemieai/codemie-opencode,keytar
+fi

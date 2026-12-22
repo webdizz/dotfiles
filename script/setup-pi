@@ -42,3 +42,15 @@ checkout="$HOME/dev/projects/sandbox/codemie-public-skills/ai-packages/factory-f
 if [ ! -d "$checkout" ]; then
   echo "WARN: $checkout is missing; the sdlc-factory profile needs it"
 fi
+
+# Headroom proxy CLI used by the pi-headroom extension (idempotent, non-fatal)
+headroom_setup="$(dirname "$0")/setup-headroom"
+if [ -x "$headroom_setup" ]; then
+  "$headroom_setup" || echo "WARN: setup-headroom failed; re-run script/setup-headroom manually"
+fi
+
+# CodeMie CLI used by the pi codemie-proxy extension (idempotent, non-fatal)
+codemie_setup="$(dirname "$0")/setup-codemie"
+if [ -f "$codemie_setup" ]; then
+  sh "$codemie_setup" || echo "WARN: setup-codemie failed; re-run script/setup-codemie manually"
+fi
