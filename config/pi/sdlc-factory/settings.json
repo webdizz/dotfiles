@@ -19,7 +19,7 @@
     "{\"source\":\"npm:pi-rtk-optimizer\",\"scope\":\"user\"}": "0.9.0",
     "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.7.0",
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
-    "{\"source\":\"npm:pi-open-tui\",\"scope\":\"user\"}": "0.4.10"
+    "{\"source\":\"npm:pi-open-tui\",\"scope\":\"user\"}": "0.5.1"
   },
   "showHardwareCursor": true,
   "defaultProvider": "kiro",
