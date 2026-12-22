@@ -40,3 +40,16 @@ for DOTFILE in *; do
   fi
 done
 
+
+# Install Homebrew + Brewfile packages (macOS/Linux) when brew is missing
+if [ $UNIX ]
+then
+  if command -v brew > /dev/null 2>&1 \
+    || [ -x /opt/homebrew/bin/brew ] || [ -x /usr/local/bin/brew ] \
+    || [ -x /home/linuxbrew/.linuxbrew/bin/brew ]
+  then
+    echo "Homebrew already installed, skipping (run script/install-brew to sync Brewfile)"
+  else
+    "$DOTFILESDIR/script/install-brew"
+  fi
+fi

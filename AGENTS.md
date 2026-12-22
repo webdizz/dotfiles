@@ -21,7 +21,7 @@ Managed via symlinks from `~/.dotfiles/` to `~/.{file}` using a POSIX shell setu
 ### Fresh machine installation
 
 ```bash
-# 1. Clone with submodules and symlink dotfiles
+# 1. Clone with submodules and symlink dotfiles (also runs script/install-brew if brew is missing)
 git clone --recursive https://github.com/webdizz/dotfiles ~/.dotfiles
 cd ~/.dotfiles && ./script/setup
 
