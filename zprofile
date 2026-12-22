@@ -7,10 +7,6 @@ case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="${PATH:+$PATH:}$HOM
 #
 
 alias ctail='grc tail'
-alias em='emacs'
-alias emd='emacs --daemon'
-alias e='emacsclient -t'
-alias ec='emacsclient -c'
 # Docker Compose shortcuts
 alias dc='docker-compose'
 alias dcup='docker-compose up --force-recreate --renew-anon-volumes'
