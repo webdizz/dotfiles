@@ -21,21 +21,12 @@ Managed via symlinks from `~/.dotfiles/` to `~/.{file}` using a POSIX shell setu
 ### Fresh machine installation
 
 ```bash
-# 1. Clone with submodules
+# 1. Clone with submodules and symlink dotfiles
 git clone --recursive https://github.com/webdizz/dotfiles ~/.dotfiles
-cd ~/.dotfiles
-
-# 2. Install Homebrew (macOS)
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
-
-# 3. Install Brewfile dependencies
-git clone https://github.com/webdizz/homebrew-brewfile ~/.homebrew-brewfile
-cd ~/.homebrew-brewfile && brew bundle
-
-# 4. Run the dotfiles setup (creates symlinks to ~)
 cd ~/.dotfiles && ./script/setup
 
-# 5. Post-setup (macOS system defaults, VS Code extensions, Vim plugins, etc.)
+# 2. Post-setup: installs Homebrew + Brewfile repo (script/install-brew),
+#    mise runtimes, VS Code extensions, macOS defaults, Vim plugins
 ./script/strap-after-setup
 ```
 
