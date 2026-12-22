@@ -27,7 +27,9 @@ fi
 
 # 2. Brewfile repo
 if [ -d "$BREWFILE_DIR/.git" ]; then
-  git -C "$BREWFILE_DIR" pull --ff-only
+  echo "Updating $BREWFILE_DIR"
+  git -C "$BREWFILE_DIR" pull --ff-only \
+    || echo "WARN: could not fast-forward $BREWFILE_DIR (local changes?); using current checkout"
 else
   git clone "$BREWFILE_REPO" "$BREWFILE_DIR" || exit 1
 fi
