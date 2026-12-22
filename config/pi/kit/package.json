@@ -1,0 +1,9 @@
+{
+  "name": "dotfiles-pi-kit",
+  "version": "1.0.0",
+  "keywords": ["pi-package"],
+  "pi": {
+    "extensions": ["./extensions"],
+    "skills": ["./skills"]
+  }
+}
