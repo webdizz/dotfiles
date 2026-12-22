@@ -42,8 +42,7 @@ zstyle ':prezto:load' pmodule \
   'python' \
   'command-not-found' \
   'history-substring-search' \
-  'autosuggestions' \
-  'tmux'
+  'autosuggestions'
 #
 # Editor
 #
