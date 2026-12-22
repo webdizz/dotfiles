@@ -73,3 +73,6 @@ export PATH="/Users/webdizz/.local/share/mise/installs/node/24.15.0/bin:$PATH"
 
 # mise — single version manager for node, java, python, terraform
 eval "$(mise activate zsh)"
+
+# API keys for pi providers (untracked)
+[[ -f ~/.pi/secrets.zsh ]] && source ~/.pi/secrets.zsh
