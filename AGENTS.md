@@ -158,7 +158,7 @@ git submodule update --init --recursive
 - Dock: auto-hide, show only open apps, 36px icons
 - Screenshots: PNG format, saved to Downloads
 - Display: sleep after 3 minutes, require password immediately
-- Languages: English + Ukrainian, metric units, UAH currency
+- Languages: Portuguese (Portugal) + English + Ukrainian, metric units, EUR currency
 - Hot corner: bottom-left starts screen saver
 
 ```bash
