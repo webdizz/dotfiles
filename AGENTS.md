@@ -10,7 +10,7 @@ Managed via symlinks from `~/.dotfiles/` to `~/.{file}` using a POSIX shell setu
 - **Shell:** Zsh + [Prezto](https://github.com/sorin-ionescu/prezto) framework
 - **Terminal:** Ghostty
 - **Editor:** Vim (Vundle plugins), Visual Studio Code
-- **Multiplexer:** Rex (already installed; not managed by this repo)
+- **Multiplexer:** Rex (already installed; only `config/rex/init.lua` and `config/rex/themes/` are tracked)
 - **Package manager:** Homebrew + `Brewfile` (kept in separate repo `~/.homebrew-brewfile`)
 - **Version manager:** mise (Node, Java, Python, Terraform)
 - **Window management:** Hammerspoon (custom Lua scripts)
