@@ -23,14 +23,14 @@
   ],
   "skills": {
     "agent-browser": {
-      "commit": "0a923358ea989d7602f0d06507ad3447c62ffe9b",
+      "commit": "4afc37cda839e2b6c6811c8967cfea98e8193492",
       "installedAt": "2026-03-25T15:47:45.362Z",
-      "skillFolderHash": "d75a393c9a371295c6d6be46c34938e76ef21184",
+      "skillFolderHash": "e1c4aba8ccbebe60881bd234b1bd11dce01e4cc2",
       "skillPath": "skills/agent-browser/SKILL.md",
       "source": "vercel-labs/agent-browser",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/agent-browser.git",
-      "updatedAt": "2026-11-24T15:39:21.400Z"
+      "updatedAt": "2026-12-23T14:35:30.448Z"
     },
     "architecture-blueprint-generator": {
       "installedAt": "2026-04-01T23:28:40.277Z",
@@ -42,14 +42,14 @@
       "updatedAt": "2026-04-01T23:28:40.277Z"
     },
     "architecture-designer": {
-      "commit": "d98d06edb54c25cfb94017c0ef830342a34a43ba",
+      "commit": "2a775921812cc1621a104c29adc2a72d0d243b9d",
       "installedAt": "2026-04-01T23:31:32.021Z",
-      "skillFolderHash": "d9baa48932919d8db398cfc0953b3ec07b08356e",
+      "skillFolderHash": "e721ff930d46eda9fdd35c95c83187c30eb66149",
       "skillPath": "plugin/skills/architecture-designer/SKILL.md",
       "source": "jeffallan/claude-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/jeffallan/claude-skills.git",
-      "updatedAt": "2026-11-24T15:39:22.952Z"
+      "updatedAt": "2026-12-23T14:35:30.456Z"
     },
     "architecture-patterns": {
       "commit": "c96b5f6552dba32e4492307493ee613581430715",
@@ -134,13 +134,14 @@
       "updatedAt": "2026-04-28T22:49:26.570Z"
     },
     "find-skills": {
+      "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802",
       "installedAt": "2026-02-03T15:35:54.482Z",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillFolderHash": "6cb366873ddff7901347c9518a34e9c0a828eaa0",
       "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "updatedAt": "2026-08-19T22:40:45.256Z"
+      "updatedAt": "2026-12-23T14:35:49.903Z"
     },
     "frontend-design": {
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
@@ -180,13 +181,14 @@
       "updatedAt": "2026-04-02T00:51:35.684Z"
     },
     "microsoft-foundry": {
+      "commit": "0d4ddd407ee765b60b432b58b725ee0a7094e19e",
       "installedAt": "2026-10-15T15:40:40.624Z",
-      "skillFolderHash": "",
+      "skillFolderHash": "f7138328ecd547ef8f7fc59ece9790a822f87bb0",
       "skillPath": ".github/plugins/azure-skills/skills/microsoft-foundry/SKILL.md",
       "source": "microsoft/azure-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/microsoft/azure-skills.git",
-      "updatedAt": "2026-11-17T12:29:14.700Z"
+      "updatedAt": "2026-12-23T14:35:57.120Z"
     },
     "multi-cloud-architecture": {
       "commit": "c96b5f6552dba32e4492307493ee613581430715",
@@ -197,16 +199,6 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/wshobson/agents.git",
       "updatedAt": "2026-11-24T15:39:22.825Z"
-    },
-    "openspec-buddy": {
-      "commit": "0bba7b3dd273eae8f5fbf6e916b81d028197747a",
-      "installedAt": "2026-08-06T18:27:59.978Z",
-      "skillFolderHash": "d4626ef4ccf6bc53e4d33e0d686da7ad83896829",
-      "skillPath": "skills/openspec-buddy/SKILL.md",
-      "source": "yong-wei/openspec-buddy",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/yong-wei/openspec-buddy.git",
-      "updatedAt": "2026-11-24T15:39:24.310Z"
     },
     "postgresql-code-review": {
       "installedAt": "2026-06-12T13:48:43.847Z",
@@ -238,14 +230,14 @@
       "updatedAt": "2026-11-24T15:39:22.353Z"
     },
     "security-audit": {
-      "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+      "commit": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
       "installedAt": "2026-12-01T12:28:27.855Z",
-      "skillFolderHash": "ccbc33ed119b28c3ef7b44a7e2081ab191ad63af",
+      "skillFolderHash": "bf3bd9717224b862e74f370be9d34b163c6e3d67",
       "skillPath": "skills/security-audit/SKILL.md",
       "source": "cloudflare/security-audit-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/cloudflare/security-audit-skill.git",
-      "updatedAt": "2026-12-02T17:48:48.871Z"
+      "updatedAt": "2026-12-23T14:36:01.947Z"
     },
     "skill-creator": {
       "installedAt": "2026-02-03T15:53:48.975Z",
@@ -266,23 +258,24 @@
       "updatedAt": "2026-08-19T22:40:47.260Z"
     },
     "ui-ux-pro-max": {
-      "commit": "a45cc5703bdfaa7899fa09143892b563eb1c7ccc",
+      "commit": "8b5fb8cac306bca82d2842e99231f3ff561955ef",
       "installedAt": "2026-03-25T16:05:38.815Z",
-      "skillFolderHash": "b20a1c148266f02d2ff8b282723845207847901d",
+      "skillFolderHash": "b52563e1a8da52d27f0039f2053ad54413b2b517",
       "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-      "updatedAt": "2026-12-01T12:42:47.505Z"
+      "updatedAt": "2026-12-23T14:36:01.981Z"
     },
     "vercel-react-best-practices": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "installedAt": "2026-03-25T15:45:46.342Z",
-      "skillFolderHash": "343db72180d05814949fef7d46be96b5c6ee86b3",
+      "skillFolderHash": "a77b7afc12ff3069c9742c7e821e03657c1ebd39",
       "skillPath": "skills/react-best-practices/SKILL.md",
       "source": "vercel-labs/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
-      "updatedAt": "2026-06-12T13:10:23.822Z"
+      "updatedAt": "2026-12-23T14:36:02.000Z"
     },
     "web-design-guidelines": {
       "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
