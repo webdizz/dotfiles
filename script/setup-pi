@@ -49,6 +49,12 @@ if [ -x "$headroom_setup" ]; then
   "$headroom_setup" || echo "WARN: setup-headroom failed; re-run script/setup-headroom manually"
 fi
 
+# MemPalace backend used by the pi memory extension (idempotent, non-fatal)
+mempalace_setup="$(dirname "$0")/setup-mempalace"
+if [ -x "$mempalace_setup" ]; then
+  "$mempalace_setup" || echo "WARN: setup-mempalace failed; re-run script/setup-mempalace manually"
+fi
+
 # CodeMie CLI used by the pi codemie-proxy extension (idempotent, non-fatal)
 codemie_setup="$(dirname "$0")/setup-codemie"
 if [ -f "$codemie_setup" ]; then

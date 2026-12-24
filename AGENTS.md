@@ -244,6 +244,7 @@ The `sdlc-factory`, `superpowers` and `unipi` pi profiles are tracked in `config
 - `config/pi/<profile>/` — per-profile files; `config/pi/shared/` — `models.json` and `permissions.json` for all
 - `config/pi/kit/` — local pi package with own extensions and skills, listed in each profile's `settings.json`
 - `script/setup-pi` — links the files into `~/.pi/profiles/<name>/` (run by `script/setup`; test: `sh script/test-setup-pi.sh`)
+- `script/setup-mempalace` — installs MemPalace (`uv tool`), the `@pi-unipi/memory` backend (run by `script/setup-pi`; the extension keeps it up to date)
 - `script/setup-codemie` — installs the pinned CodeMie CLI (`npm -g`) for the kit's `codemie-proxy` extension (run by `script/setup-pi`; bump `CODEMIE_VERSION` to upgrade)
 
 New machine: run `script/setup`, create `~/.pi/secrets.zsh` (mode 600) exporting

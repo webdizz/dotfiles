@@ -1,0 +1,16 @@
+#!/bin/sh
+# Install the MemPalace CLI, the backend of the pi @pi-unipi/memory extension.
+# Uses uv (from the Brewfile) with a pinned Python 3.14, like setup-headroom.
+# The version is not pinned: the extension upgrades it with `uv tool upgrade`.
+# Safe to re-run; non-fatal when uv is missing.
+set -eu
+
+PYTHON_VERSION=3.14
+
+if ! command -v uv >/dev/null 2>&1; then
+  echo "WARN: uv not found; install it via the Brewfile (brew bundle) and re-run script/setup-mempalace"
+  exit 0
+fi
+
+uv tool install --python "$PYTHON_VERSION" mempalace
+command -v mempalace >/dev/null 2>&1 || echo "WARN: mempalace not on PATH; check that ~/.local/bin is on PATH"
