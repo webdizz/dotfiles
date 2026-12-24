@@ -8,22 +8,29 @@
     "npm:pi-permissions",
     "npm:pi-lens",
     "npm:graphify-pi",
-    "git:github.com/obra/superpowers",
+    {
+      "source": "git:github.com/obra/superpowers",
+      "extensions": []
+    },
     "~/dev/projects/sandbox/codemie-public-skills/ai-packages/factory-floor-pi",
     "npm:pi-open-tui",
     "npm:pi-provider-kiro",
-    "~/.config/pi/kit"
+    "~/.config/pi/kit",
+    "npm:@pi-unipi/memory"
   ],
   "lastChangelogVersion": "1.10.0",
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-rtk-optimizer\",\"scope\":\"user\"}": "0.9.0",
-    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.7.0",
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.8.0",
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
     "{\"source\":\"npm:pi-open-tui\",\"scope\":\"user\"}": "0.5.1"
   },
   "showHardwareCursor": true,
   "defaultProvider": "kiro",
   "defaultModel": "claude-haiku-5-5",
+  "pi-provider-kiro": {
+    "showUsageInFooter": true
+  },
   "enabledModels": [
     "kiro/claude-haiku-5-5",
     "kiro/claude-sonnet-5-5",

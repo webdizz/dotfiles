@@ -22,8 +22,8 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:@teelicht/pi-superagents\",\"scope\":\"user\"}": "1.14.4",
     "{\"source\":\"npm:pi-rtk-optimizer\",\"scope\":\"user\"}": "0.9.0",
-    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.6.1",
-    "{\"source\":\"npm:pi-open-tui\",\"scope\":\"user\"}": "0.4.10"
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.8.0",
+    "{\"source\":\"npm:pi-open-tui\",\"scope\":\"user\"}": "0.5.1"
   },
   "defaultProvider": "anthropic",
   "defaultModel": "claude-haiku-5-5",

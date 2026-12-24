@@ -1,12 +1,12 @@
 {
   "enabled": true,
-  "header": true,
-  "inlineFooter": false,
+  "header": false,
+  "inlineFooter": true,
   "copyButtons": true,
   "settingsLanguage": "en",
-  "cursorStyle": "block",
+  "cursorStyle": "underlineBlink",
   "icons": {
-    "mode": "auto"
+    "mode": "nerd"
   },
   "footerCwdFormat": "auto",
   "footerSegments": {
@@ -24,6 +24,7 @@
     "liveTps": true,
     "extensionSegments": true,
     "extensionStatuses": true,
+    "extensionStatusesInMainRow": false,
     "capitalizeProviderName": true,
     "nerdIconSpacing": false
   },
