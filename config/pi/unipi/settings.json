@@ -1,4 +1,5 @@
 {
+  "defaultTools": ["+codemode"],
   "packages": [
     "npm:pi-permissions",
     "npm:pi-rtk-optimizer",

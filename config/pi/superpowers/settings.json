@@ -1,4 +1,5 @@
 {
+  "defaultTools": ["+codemode"],
   "packages": [
     "npm:@teelicht/pi-superagents",
     "npm:@pi-unipi/memory",

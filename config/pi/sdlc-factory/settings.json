@@ -1,4 +1,5 @@
 {
+  "defaultTools": ["+codemode"],
   "packages": [
     "npm:@pi-unipi/kanboard",
     "npm:@pi-unipi/input-shortcuts",
